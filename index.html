@@ -194,7 +194,89 @@
   }
   
   @media (max-width: 768px) {
-    .progress-container { grid-column: span 1; }
+    header {
+      padding: 16px 20px;
+    }
+    .header-content {
+      flex-direction: column;
+      align-items: stretch;
+      gap: 12px;
+    }
+    .brand {
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 8px !important;
+    }
+    .brand h1 {
+      font-size: 20px !important;
+    }
+    .brand p {
+      font-size: 12px !important;
+    }
+    .brand img {
+      height: 38px !important;
+    }
+    .header-actions {
+      flex-direction: column;
+      align-items: stretch;
+      gap: 10px;
+    }
+    .search-bar {
+      width: 100% !important;
+    }
+    .checkbox-wrapper {
+      justify-content: center;
+    }
+    .utility-btn {
+      justify-content: center;
+    }
+    .dashboard {
+      padding: 0 16px;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+    .progress-container {
+      grid-column: span 2;
+    }
+    .stat-card {
+      padding: 12px 14px;
+    }
+    .stat-val {
+      font-size: 22px;
+    }
+    .category-nav {
+      padding: 0 16px;
+      margin-top: 16px;
+      gap: 6px;
+    }
+    .nav-tab {
+      padding: 8px 14px;
+      font-size: 13px;
+    }
+    main {
+      margin-top: 16px;
+      padding: 0 10px;
+    }
+    .q-card {
+      padding: 20px 16px;
+      border-radius: 12px;
+    }
+    .q-text {
+      font-size: 15.5px;
+      margin-bottom: 16px;
+    }
+    .opt-btn {
+      padding: 12px 14px;
+      font-size: 13.5px;
+      margin-bottom: 8px;
+    }
+    .opt-btn:hover:not(.locked) {
+      transform: none; /* Disable translation hover effect on mobile */
+    }
+    .opt-btn::after {
+      right: 14px; /* Move checkmark closer on mobile */
+    }
   }
   
   .progress-bar-wrap {
